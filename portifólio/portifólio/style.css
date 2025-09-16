@@ -1,0 +1,238 @@
+        * {
+        margin: 0;                       
+        padding: 0;                       
+        box-sizing: border-box;           
+        font-family: 'kanit', sans-serif; 
+    }
+
+    body {
+        background-color: black;
+    }
+
+    .cabecalho {
+        background-color: black;
+        padding: 20px;
+        text-align: center;        
+        position: relative;
+    }
+
+    .container-header {
+        max-width: 1200px;          
+        margin: 0 auto;
+        position: relative;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 20px;
+        align-items: center;
+        
+    }
+
+    .nav-links ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        padding: 20px;
+        margin: 20px;
+        gap: 25px;
+        
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: rgb(96, 133, 255);
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        margin-top: 0;
+        align-items: center;
+    }
+
+    .corpo {
+        padding-left: 10%;
+        padding-right: 50px;
+    }
+
+    .corpo h1 {
+        font-size: 1.60rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: rgb(41, 91, 255);
+    }
+
+    .corpo p {
+        font-size: 1.40rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: #ddd;
+        
+    }
+
+    .corpo-1 {
+        padding-left: 10%;
+        padding-right: 50px;
+    }
+
+    .corpo-1 h1 {
+        font-size: 1.70rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: rgb(41, 91, 255);
+    }
+
+    .corpo-1 p {
+        font-size: 1.50rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: #ddd;
+        
+    }
+
+    .corpo-1 h2 {
+        font-size: 1.60rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: #295bff;
+    }
+
+    .corpo-1 p {
+        font-size: 1.10rem;
+        font-weight: 300;
+        max-width: 400px;
+        line-height: 1.5;
+        color: #ddd;
+        
+    }
+
+    .apresentacao {
+    display: flex;            
+    align-items: center;      
+    justify-content: flex-start;  
+    gap: 40vh;                  
+    padding: 50px 5%;          
+    }
+
+    .foto img {
+        width: 400px;   
+        height: auto;
+        border-radius: 15px;
+    }
+
+    .foto-container {
+    position: relative;
+    display: inline-block;
+    }
+
+    .minha {
+    width: 300px;
+    border-radius: 30px;
+    position: relative;
+    z-index: 1; 
+    }
+
+    .decoracao {
+    position: absolute;
+    top: -60px;   
+    left: 10px;  
+    width: 110%;  
+    height: 110%;
+    z-index: 0;   
+    }
+
+    .corpo-2 {
+    position: absolute;
+    top: 190px;   
+    left: 120vh;  
+    width: 40%;  
+    height: 0%;
+    }
+
+    .container {
+  max-width: 900px;
+  margin: auto;
+  background: #bdbdbd;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+}
+
+header p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #2d98df;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+
+ul {
+  list-style-type: none;
+  margin-left: 10px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.95rem;
+}
+
+.highlight {
+  color: #2276ad;
+  font-weight: bold;
+}
+
+.corpo-3 {
+    max-width: 800px;        
+    margin: 0 auto;          
+    padding: 60px 20px;      
+    
+}
+
+.corpo-3 h1 {
+    font-size: 1.8rem;
+    font-weight: 300;
+    color: rgb(41, 91, 255);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.corpo-3 p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #ddd;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: left;
+}
